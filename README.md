@@ -1,2 +1,2 @@
 # AstroMilkyWayStack
-AstroMilkyWayStack for Windows
+MilkyWay Stacking tool for Windows
