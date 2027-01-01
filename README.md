@@ -5,7 +5,8 @@ Milky Way landscape stacking tool for Windows. It stacks the sky and the landsca
 ## [⬇ Download AstroMilkyWayStack for Windows](https://github.com/diuron/AstroMilkyWayStack/releases/latest/download/AstroMilkyWayStack.zip)
 
 Please use this link, not the green "Code" button. That button does not include the program.
-
+<img width="773" height="515" alt="MilkyWay_01" src="https://github.com/user-attachments/assets/1473d5f9-a2ca-4b3d-a802-cd1803687cb4" />
+*Milky Way landscape made with AstroMilkyWayStack. Original photos by Nightscape Images, used with permission.*
 ## Features
 
 - Aligns and stacks the sky on the stars
