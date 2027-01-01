@@ -1,1 +1,2 @@
 # AstroMilkyWayStack
+AstroMilkyWayStack for Windows
