@@ -2,6 +2,10 @@
 
 Milky Way landscape stacking tool for Windows. It stacks the sky and the landscape separately, then blends them into one image.
 
+## [⬇ Download AstroMilkyWayStack for Windows](https://github.com/diuron/AstroMilkyWayStack/releases/latest/download/AstroMilkyWayStack.zip)
+
+Please use this link, not the green "Code" button. That button does not include the program.
+
 ## Features
 
 - Aligns and stacks the sky on the stars
